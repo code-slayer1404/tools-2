@@ -1,0 +1,243 @@
+
+
+
+{
+    "en": {
+        "header": {
+            "titleStart": "Free Tools to Make",
+            "titleEnd": "Simple",
+            "words": [
+                {
+                    "text": "Everything",
+                    "color": "#7C3AED"
+                },
+                {
+                    "text": "PDFs",
+                    "color": "#E11D48"
+                },
+                {
+                    "text": "Videos",
+                    "color": "#2563EB"
+                },
+                {
+                    "text": "Images",
+                    "color": "#059669"
+                }
+            ],
+            "subtitle": "We offer PDF, video, image and other online tools to make your life easier"
+        },
+        "navbar": {
+            "logo": "EaseMyTools",
+            "menus": [
+                {
+                    "key": "pdf",
+                    "title": "PDF",
+                    "items": [
+                        {
+                            "id": "merge",
+                            "icon": "📑",
+                            "label": "Merge PDF"
+                        },
+                        {
+                            "id": "split",
+                            "icon": "✂️",
+                            "label": "Split PDF"
+                        },
+                        {
+                            "id": "compress",
+                            "icon": "📉",
+                            "label": "Compress PDF"
+                        }
+                    ]
+                },
+                {
+                    "key": "image",
+                    "title": "Image",
+                    "items": [
+                        {
+                            "id": "removebg",
+                            "icon": "🖼️",
+                            "label": "Remove BG"
+                        },
+                        {
+                            "id": "resize",
+                            "icon": "📏",
+                            "label": "Resize"
+                        },
+                        {
+                            "id": "convert",
+                            "icon": "🔄",
+                            "label": "Convert"
+                        }
+                    ]
+                },
+                {
+                    "key": "video",
+                    "title": "Video",
+                    "items": [
+                        {
+                            "id": "compress",
+                            "icon": "🎥",
+                            "label": "Compress"
+                        },
+                        {
+                            "id": "mute",
+                            "icon": "🔇",
+                            "label": "Mute"
+                        },
+                        {
+                            "id": "convert",
+                            "icon": "🔄",
+                            "label": "Convert"
+                        }
+                    ]
+                },
+                {
+                    "key": "file",
+                    "title": "File",
+                    "items": [
+                        {
+                            "id": "excel",
+                            "icon": "📊",
+                            "label": "Split Excel"
+                        },
+                        {
+                            "id": "word",
+                            "icon": "📝",
+                            "label": "Word → PDF"
+                        },
+                        {
+                            "id": "ppt",
+                            "icon": "📽️",
+                            "label": "PPT → PDF"
+                        }
+                    ]
+                }
+            ],
+            "actions": {
+                "signin": "Sign In",
+                "dark": "🌙 Dark",
+                "light": "☀️ Light"
+            }
+        }
+    },
+    "hi": {
+        "header": {
+            "titleStart": "मुफ़्त टूल्स जो बनाते हैं",
+            "titleEnd": "आसान",
+            "words": [
+                {
+                    "text": "सबकुछ",
+                    "color": "#7C3AED"
+                },
+                {
+                    "text": "पीडीएफ़",
+                    "color": "#E11D48"
+                },
+                {
+                    "text": "वीडियो",
+                    "color": "#2563EB"
+                },
+                {
+                    "text": "छवियाँ",
+                    "color": "#059669"
+                }
+            ],
+            "subtitle": "हम पीडीएफ़, वीडियो, इमेज और अन्य ऑनलाइन टूल्स प्रदान करते हैं जो आपका जीवन आसान बनाते हैं"
+        },
+        "navbar": {
+            "logo": "EaseMyTools",
+            "menus": [
+                {
+                    "key": "pdf",
+                    "title": "पीडीएफ़",
+                    "items": [
+                        {
+                            "id": "merge",
+                            "icon": "📑",
+                            "label": "पीडीएफ़ जोड़ें"
+                        },
+                        {
+                            "id": "split",
+                            "icon": "✂️",
+                            "label": "पीडीएफ़ विभाजित करें"
+                        },
+                        {
+                            "id": "compress",
+                            "icon": "📉",
+                            "label": "पीडीएफ़ संपीड़ित करें"
+                        }
+                    ]
+                },
+                {
+                    "key": "image",
+                    "title": "छवि",
+                    "items": [
+                        {
+                            "id": "removebg",
+                            "icon": "🖼️",
+                            "label": "पृष्ठभूमि हटाएँ"
+                        },
+                        {
+                            "id": "resize",
+                            "icon": "📏",
+                            "label": "आकार बदलें"
+                        },
+                        {
+                            "id": "convert",
+                            "icon": "🔄",
+                            "label": "कन्वर्ट करें"
+                        }
+                    ]
+                },
+                {
+                    "key": "video",
+                    "title": "वीडियो",
+                    "items": [
+                        {
+                            "id": "compress",
+                            "icon": "🎥",
+                            "label": "संपीड़ित करें"
+                        },
+                        {
+                            "id": "mute",
+                            "icon": "🔇",
+                            "label": "मूक करें"
+                        },
+                        {
+                            "id": "convert",
+                            "icon": "🔄",
+                            "label": "कन्वर्ट करें"
+                        }
+                    ]
+                },
+                {
+                    "key": "file",
+                    "title": "फ़ाइल",
+                    "items": [
+                        {
+                            "id": "excel",
+                            "icon": "📊",
+                            "label": "एक्सेल विभाजित करें"
+                        },
+                        {
+                            "id": "word",
+                            "icon": "📝",
+                            "label": "वर्ड → पीडीएफ़"
+                        },
+                        {
+                            "id": "ppt",
+                            "icon": "📽️",
+                            "label": "पीपीटी → पीडीएफ़"
+                        }
+                    ]
+                }
+            ],
+            "actions": {
+                "signin": "साइन इन",
+                "dark": "🌙 डार्क",
+                "light": "☀️ लाइट"
+            }
+        }
+    }
+}
