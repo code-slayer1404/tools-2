@@ -1,0 +1,119 @@
+/* Container (centered, full-width up to max) */
+.container {
+    width: 100%;
+    max-width: 800px;
+    /* change as needed */
+    margin: 20px auto;
+    padding: 16px;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+}
+/* Cards (make children stretch to container width) */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    background: var(--card-light);
+    color: var(--text-light);
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    margin-bottom: 16px;
+    box-sizing: border-box;
+}
+
+/* Inputs */
+.card > input {
+    padding: 8px;
+    margin: 8px 0;
+    width: 50%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: var(--card-light);
+    color: var(--text-light);
+}
+
+/* Buttons */
+.btn {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* Language button list */
+.languages ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.languages li {
+    list-style: none;
+}
+
+/* Transcript block */
+.transcript {
+    margin-top: 20px;
+    background: var(--card-light);
+    padding: 12px;
+    border-radius: 8px;
+    white-space: pre-wrap;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Translator row (input + button) */
+.translator {
+    margin-top: 12px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    width: 100%;
+}
+
+/* Make translate input narrower than main input, if desired */
+.translator .input {
+    flex: 1;
+    margin: 0;
+}
+
+/* Dark mode overrides (body must have class 'dark' for this to work) */
+body.dark .card,
+body.dark .transcript,
+body.dark .input {
+    background: var(--card-dark);
+    color: var(--text-dark);
+}
+
+body.dark .input {
+    border: 1px solid #374151;
+}
+
+
+
+/* small screens: keep readable padding */
+@media (max-width: 480px) {
+    .container {
+        padding: 12px;
+    }
+
+    .btn {
+        padding: 8px 10px;
+    }
+}

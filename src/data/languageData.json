@@ -1,6 +1,3 @@
-
-
-
 {
     "en": {
         "header": {
@@ -119,6 +116,17 @@
                 "dark": "🌙 Dark",
                 "light": "☀️ Light"
             }
+        },
+        "transcript": {
+            "enterUrl": "Enter YouTube URL",
+            "fetchLanguages": "Fetch Languages",
+            "availableTranscripts": "Available Transcripts",
+            "transcript": "Transcript",
+            "customTranslation": "Custom Translation",
+            "translate": "Translate",
+            "placeholderLangCode": "e.g. hi, fr, es",
+            "loading": "Loading...",
+            "noTranscript": "No transcript found."
         }
     },
     "hi": {
@@ -238,6 +246,17 @@
                 "dark": "🌙 डार्क",
                 "light": "☀️ लाइट"
             }
+        },
+        "transcript": {
+            "enterUrl": "यूट्यूब लिंक डालें",
+            "fetchLanguages": "भाषाएँ लाएँ",
+            "availableTranscripts": "उपलब्ध ट्रांसक्रिप्ट",
+            "transcript": "ट्रांसक्रिप्ट",
+            "customTranslation": "कस्टम अनुवाद",
+            "translate": "अनुवाद करें",
+            "placeholderLangCode": "जैसे hi, fr, es",
+            "loading": "लोड हो रहा है...",
+            "noTranscript": "कोई ट्रांसक्रिप्ट नहीं मिला।"
         }
     }
 }
